@@ -33,3 +33,17 @@
 * Peter Svedman - https://codepen.io/petersvedman/pen/zqQRyo - May 24, 2016 at 6:11 am
 * Ken Kousen - https://github.com/kousen/IntroGroovy , https://play.google.com/store/apps/details?id=com.kousenit.icrdb - June 1, 2016 at 10:19 am
 * Totally Not Chuck Norris - https://github.com/Capuno/Cowsay-with-chuck-api - August 23, 2016 at 2:37 pm
+
+## http://www.icndb.com/about/
+### Application/Repos/Client
+* Juhapekka Piiroinen - http://store.ovi.com/content/256323 - February 21, 2012 at 11:29 am
+* Alex - http://sourceforge.net/projects/chucknorristi/ - June 26, 2012 at 7:41 am
+* TheAssassin - https://launchpad.net/pyicndb - June 8, 2013 at 11:34 am
+* Jeff Hansen - http://www.windowsphone.com/en-us/store/app/chuck-norris-facts/0d08f6b4-25ea-45a8-91d2-d1686124b7b1 - June 30, 2013 at 2:31 pm
+* Simpleapp Android - https://play.google.com/store/apps/details?id=com.simpleappandroid.chucknorrisjokes - September 14, 2013 at 4:44 pm
+* Kwabena Aning - https://github.com/mildlyskilled/chucknorris - April 29, 2015 at 2:13 pm
+* Steven - http://volv.org/fcc/quotegen/ - November 21, 2015 at 7:59 pm
+* Mahmoud Khater - https://developer.amazon.com/public/solutions/alexa/alexa-skills-kit/getting-started-guide - December 2, 2015 at 7:22 pm
+* Ignacio Avila - https://github.com/ignacioavila/ChuckReligion - March 29, 2016 at 11:01 am
+* TuxInvader - https://github.com/TuxInvader/st2_chuck - October 11, 2016 at 10:34 pm
+* Adrian Abreu - https://aabreuglez.github.io/chuck-norris-angular-client/ - October 23, 2016 at 7:47 pm
