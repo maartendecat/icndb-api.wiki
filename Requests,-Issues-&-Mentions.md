@@ -53,3 +53,9 @@
 * Ken Kousen - https://play.google.com/store/apps/details?id=com.kousenit.icndb - June 8, 2013 at 6:00 am
 * Ross McKinlay - http://pinksquirrellabs.com/post/2014/02/21/The-Don-Syme-type-provider.aspx - February 21, 2014 at 11:13 am
 * Alex Kovshovik - http://choker.shovik.com/ [unavailable] - March 31, 2016 at 11:21 pm
+
+## http://www.icndb.com/libraries/
+### Application/Repos/Client
+* Philippe CARLE - https://github.com/KodingKittens/ChuckConsoleBundle - April 20, 2015 at 10:06 pm
+* Phil Simmons - https://github.com/lobobabysaurus/chuck-norris-api - November 17, 2015 at 5:50 am
+* Adiyat Mubarak - https://github.com/Keda87/chuck-norris-pythona - June 2, 2016 at 10:41 am
