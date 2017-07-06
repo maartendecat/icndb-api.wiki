@@ -47,3 +47,9 @@
 * Ignacio Avila - https://github.com/ignacioavila/ChuckReligion - March 29, 2016 at 11:01 am
 * TuxInvader - https://github.com/TuxInvader/st2_chuck - October 11, 2016 at 10:34 pm
 * Adrian Abreu - https://aabreuglez.github.io/chuck-norris-angular-client/ - October 23, 2016 at 7:47 pm
+
+## http://www.icndb.com/on-your-website/
+### Application/Repos/Client
+* Ken Kousen - https://play.google.com/store/apps/details?id=com.kousenit.icndb - June 8, 2013 at 6:00 am
+* Ross McKinlay - http://pinksquirrellabs.com/post/2014/02/21/The-Don-Syme-type-provider.aspx - February 21, 2014 at 11:13 am
+* Alex Kovshovik - http://choker.shovik.com/ [unavailable] - March 31, 2016 at 11:21 pm
