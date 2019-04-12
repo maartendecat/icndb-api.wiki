@@ -1,21 +1,23 @@
-* Knock knock, Whos there? Chuck Noris! Chuck Noris who? …? Sorry, jokes over when Chuck Noris gets involved!
+~~striked~~ jokes are already in pull request or in master
+
+* ~~Knock knock, Whos there? Chuck Noris! Chuck Noris who? …? Sorry, jokes over when Chuck Noris gets involved!~~
 * once chuck Norris brought his cat to the dog park, the next day it was the national pet cemetery and his cat was the guard
 * Chuck Norris doesn’t get up in the morning, put on his boots, and get ready for work; he gets up expecting his boots to already be on while his work gets ready for him!
-* Chuck Norris doesn’t win, he allows you to loose.
+* ~~Chuck Norris doesn’t win, he allows you to loose.~~
 * To figure out how many women Chuck Norris has been with, ask him, take the number he gives you, and divide it by zero.
 * Chuck Norris told the Most Interesting Man in the World that he can only drink Dos Equis.
-* Chuck Norris knows Victoria’s Secret
+* ~~Chuck Norris knows Victoria’s Secret~~
 * On his 16th birthday,Chuck Norris turned 21 and could legally drink.
 * Chuck Norris can restore an Oracle database.
 * Chuck Norris once pitched a no hitter from the bullpen. 
 * Chuck Norris wrestled an anaconda for five hours before he realized he was masturbating.
 * There is no chin under Chuck Norris’ beard…just another fist.
-* Tornados occur when Chuck Norris sneezes.
+* ~~Tornados occur when Chuck Norris sneezes.~~
 * Chuck Norris can understand women.
 * Chuck Norris can piss his name in concrete.
 * Sharks have a Chuck Norris week.
 * Chuck Norris can speak Russian in Chinese.
-* Chuck Norris once sold eBay to eBay on eBay.
+* ~~Chuck Norris once sold eBay to eBay on eBay.~~
 * Chuck Norris can open a tin of paint with his dick.
 * Chuck Norris’s dog pick’s up his own shit because Chuck Norris does take shit from anyone.
 * Chuck Norris can sneeze with his eyes open.
