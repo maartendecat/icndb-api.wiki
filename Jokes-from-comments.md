@@ -64,7 +64,7 @@
 * The dinosaurs crossed Chuck Norris once. Once
 * Chuck Norris once had sex with an dinosaur…. Godzilla was the outcome.
 * chuck norris dad didnt make chuck norris chuck norris made himself
-* Chuck Norris can lock a safe and keep the key inside it.
+* ~~Chuck Norris can lock a safe and keep the key inside it.~~
 * Chuck Norris doesn’t fly,the sky crawls under chuck Norris.
 * Chuck Norris can send text messages via a public telephone
 * Chuck Norris dropped his used condom in the sewer, 9 months later the ninja turtle’s were born!
@@ -81,22 +81,22 @@
 * Chuck Norris once said to Wolverine, ‘Hey Wolvie, aren’t 4 claws a little too much?’ Since then, Wolverine uses 3 claws only.
 * Chuck Norris’s computer doesn’t have autocorrect because know one tells chuck Norris he’s wrong
 * Chuck Norris doesn’t play hide and seek he plays hide and pray I don’t find you
-* Chuck Norris puts sunglasses on to protect the sun from his eyes
+* ~~Chuck Norris puts sunglasses on to protect the sun from his eyes~~
 * If Chuck Norris looked in the mirror, the reflection would come out of the mirror and build a mountain called mount. norris and on top of it there would be a temple for chuck norris and olny he would be able to reach it.
 * Superman and Chuck Norris once had an arm wrestling contest. The loser had to wear their underpants on the outside.
-* Chuck Norris has been to Mars, why else is there no life there?
+* ~~Chuck Norris has been to Mars, why else is there no life there?~~ (duplicate)
 * What the Bible doesn’t say is that Mary had twins when Jesus was born. The second child was Chuck Norris.
 * Apollo 13 screwed up because Chuck Norris was getting bored.
 * Chuck Norris already caught’em all, on a home phone!
 * At E3, they left Chuck Norris to try out the new game Terraria. When they got back, he was playing it in 3D.
 * The roundhouse kick was invented when Chuck Norris slipped on a banana peel. It wasn’t how his foot flew upwards, it was his reaction to the banana.
-* Chuck Norris doesn’t turn on his faucet, he stares at it until it cries.
+* ~~Chuck Norris doesn’t turn on his faucet, he stares at it until it cries.~~
 * When you see Chuck Norris, Chuck Norris sees you. When you can’t see Chuck Norris, you’re probably seconds away from death.
-* Jesus can walk on water, but Chuck Norris can swim on land.
+* ~~Jesus can walk on water, but Chuck Norris can swim on land.~~ (duplicate)
 * Chuck Norris can make a fire by rubbing two ice cubes together.
 * Saturn was created when Chuck Norris proposed to Gena.
-* Chuck Norris made the sun by rubbing his hands together.
-* Chuck Norris urinated in a truck once as a joke. That truck is now known as Optimus Prime.
+* ~~Chuck Norris made the sun by rubbing his hands together.~~
+* ~~Chuck Norris urinated in a truck once as a joke. That truck is now known as Optimus Prime.~~
 * Legos were invented when Chuck Norris roundhouse kicked a plastic factory.
 * Chuck Norris was invited to fight the strongest man in the world. Then he realized that it would be stupid to fight himself.
 * Chuck Norris has a grizzly bear carpet. It’s not dead, it’s just too afraid to move
@@ -117,5 +117,5 @@
 * Chuck fought superman in a bet the loser had to wear underpants on the outside of his pants
 * Chuck Norris passed his calculus class by walking in, grabbing the wall, and throwing it at the teacher.
 * Chuck Norris lost his virginity before his dad.
-* Chuck Norris knows Victoria’s Secret.
-* Chuck Norris can build a snowman out of rain.
+* ~~Chuck Norris knows Victoria’s Secret. (duplicate)~~
+* ~~Chuck Norris can build a snowman out of rain.~~
