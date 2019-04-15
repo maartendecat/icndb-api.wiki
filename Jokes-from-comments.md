@@ -13,15 +13,15 @@
 * Chuck Norris wrestled an anaconda for five hours before he realized he was masturbating.
 * There is no chin under Chuck Norris’ beard…just another fist.
 * ~~Tornados occur when Chuck Norris sneezes.~~
-* Chuck Norris can understand women.
+* ~~Chuck Norris can understand women.~~
 * Chuck Norris can piss his name in concrete.
 * Sharks have a Chuck Norris week.
 * Chuck Norris can speak Russian in Chinese.
 * ~~Chuck Norris once sold eBay to eBay on eBay.~~
 * Chuck Norris can open a tin of paint with his dick.
 * Chuck Norris’s dog pick’s up his own shit because Chuck Norris does take shit from anyone.
-* Chuck Norris can sneeze with his eyes open.
-* Chuck Norris once visited the Virgin Islands, now they’re called The Islands!
+* ~~Chuck Norris can sneeze with his eyes open.~~
+* ~~Chuck Norris once visited the Virgin Islands, now they’re called The Islands!~~
 * Specsavers should have gone to Chuck Norris.
 * When Alexander Bell invented the telephone he had 3 missed calls from Chuck Norris.
 * Chuck Norris counted to infinity – Twice.
